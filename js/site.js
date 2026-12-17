@@ -1,41 +1,3 @@
-// Theme toggle
-(function () {
-  var root = document.documentElement;
-  var toggle = document.querySelector('.theme-toggle');
-  if (!toggle) return;
-
-  var media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
-
-  function systemPref() {
-    return media && media.matches ? 'dark' : 'light';
-  }
-  function currentTheme() {
-    return root.getAttribute('data-theme') || systemPref();
-  }
-  function reflect(theme) {
-    toggle.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
-  }
-  function applyTheme(theme) {
-    root.setAttribute('data-theme', theme);
-    reflect(theme);
-    try { localStorage.setItem('theme', theme); } catch (e) {}
-  }
-
-  reflect(currentTheme());
-  toggle.addEventListener('click', function () {
-    applyTheme(currentTheme() === 'dark' ? 'light' : 'dark');
-  });
-
-  // Follow the OS while the visitor hasn't made an explicit choice
-  if (media && media.addEventListener) {
-    media.addEventListener('change', function () {
-      var stored = null;
-      try { stored = localStorage.getItem('theme'); } catch (e) {}
-      if (stored !== 'light' && stored !== 'dark') { reflect(systemPref()); }
-    });
-  }
-})();
-
 // Mobile nav toggle
 (function () {
   var head = document.querySelector('.site-head');
@@ -192,8 +154,8 @@
 })();
 
 // For anyone reading the source
-console.log('%cGET / → 200 OK', 'font-family:monospace;font-size:13px;font-weight:bold;color:#8C5A36');
-console.log('%cLooking under the hood already? I like that. Say hi: karkitrinabh30@gmail.com', 'font-family:monospace;font-size:12px;color:#8C5A36');
+console.log('%cGET / → 200 OK', 'font-family:monospace;font-size:13px;font-weight:bold;color:#6B5142');
+console.log('%cLooking under the hood already? I like that. Say hi: karkitrinabh30@gmail.com', 'font-family:monospace;font-size:12px;color:#6B5142');
 
 // Footer year, so it never goes stale
 (function () {
