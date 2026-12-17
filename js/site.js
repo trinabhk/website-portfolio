@@ -176,11 +176,11 @@
   var el = document.getElementById('local-time');
   if (!el) return;
   var fmt = new Intl.DateTimeFormat('en-GB', {
-    timeZone: 'Asia/Kathmandu', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+    timeZone: 'Asia/Kathmandu', hour: 'numeric', minute: '2-digit', hour12: true
   });
   var timer = null;
 
-  function tick() { el.textContent = fmt.format(new Date()) + ' NPT'; }
+  function tick() { el.textContent = fmt.format(new Date()).toLowerCase(); }
   function start() { if (!timer) { tick(); timer = setInterval(tick, 1000); } }
   function stop() { if (timer) { clearInterval(timer); timer = null; } }
 
@@ -192,5 +192,11 @@
 })();
 
 // For anyone reading the source
-console.log('%cGET / → 200 OK', 'font-family:monospace;font-size:13px;font-weight:bold;color:#14794E');
-console.log('%cLooking under the hood already? I like that. If you\'re hiring or just want to talk technical SEO: karkitrinabh30@gmail.com', 'font-family:monospace;font-size:12px;color:#868C93');
+console.log('%cGET / → 200 OK', 'font-family:monospace;font-size:13px;font-weight:bold;color:#8C5A36');
+console.log('%cLooking under the hood already? I like that. Say hi: karkitrinabh30@gmail.com', 'font-family:monospace;font-size:12px;color:#8C5A36');
+
+// Footer year, so it never goes stale
+(function () {
+  var el = document.getElementById('year');
+  if (el) el.textContent = new Date().getFullYear();
+})();
