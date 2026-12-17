@@ -167,7 +167,7 @@
 (function () {
   var original = document.title;
   document.addEventListener('visibilitychange', function () {
-    document.title = document.hidden ? '410 Gone - come back?' : original;
+    document.title = document.hidden ? '410 Gone. Come back?' : original;
   });
 })();
 
@@ -193,4 +193,4 @@
 
 // For anyone reading the source
 console.log('%cGET / → 200 OK', 'font-family:monospace;font-size:13px;font-weight:bold;color:#14794E');
-console.log('%cLooking under the hood already - I like that. If you\'re hiring or just want to talk technical SEO: karkitrinabh30@gmail.com', 'font-family:monospace;font-size:12px;color:#868C93');
+console.log('%cLooking under the hood already? I like that. If you\'re hiring or just want to talk technical SEO: karkitrinabh30@gmail.com', 'font-family:monospace;font-size:12px;color:#868C93');

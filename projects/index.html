@@ -18,20 +18,20 @@
 <meta property="og:image" content="https://trinabh.com.np/images/og-banner.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Trinabh Karki - Technical SEO Analyst">
+<meta property="og:image:alt" content="Trinabh Karki, Technical SEO Analyst">
 <meta property="og:locale" content="en_NP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Technical SEO Case Studies & Work | Trinabh Karki">
 <meta name="twitter:description" content="Technical SEO work covering Soft 404 recovery, redirect cleanup, XML sitemap architecture, Search Console setup, analytics tracking and website migrations.">
 <meta name="twitter:image" content="https://trinabh.com.np/images/og-banner.png">
-<meta name="twitter:image:alt" content="Trinabh Karki - Technical SEO Analyst">
+<meta name="twitter:image:alt" content="Trinabh Karki, Technical SEO Analyst">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/ibm-plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/main.css">
-<link rel="alternate" type="application/rss+xml" title="Trinabh Karki - Writing" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Writing by Trinabh Karki" href="/feed.xml">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -114,7 +114,7 @@
             "@id": "https://trinabh.com.np/projects/#search-console-launch",
             "url": "https://trinabh.com.np/projects/#search-console-launch",
             "name": "Clean Search Console foundation for a launch",
-            "description": "The site was measurable and crawlable from day one, with a verified property and a registered, error-free sitemap.",
+            "description": "The site could be tracked and crawled from launch day, with a verified property and a registered, error-free sitemap.",
             "keywords": "GSC verification, DNS / TXT, Bing, Analytics",
             "author": {
               "@id": "https://trinabh.com.np/#person"
@@ -194,8 +194,8 @@
         <article class="card reveal" id="soft-404">
           <span class="num" data-status="200">case 01 · 200 OK</span>
           <h3>Recovering an e-commerce store from <a href="/services/#crawl-repair">Soft 404s</a></h3>
-          <p style="margin-bottom:1rem"><strong>Context.</strong> Empty and thin category pages on a store were being treated by Google as Soft 404s - pages that return a 200 status but look like errors - so they dropped out of the index and dragged on crawl efficiency.</p>
-          <p style="margin-bottom:1rem"><strong>What I did.</strong> Audited the affected templates, added proper handling for genuinely empty categories, removed accidental <code>noindex</code> directives on pages that should rank, and corrected <a href="/blog/technical-seo-audit-checklist/">canonicals</a> so Google stopped seeing duplicates.</p>
+          <p style="margin-bottom:1rem"><strong>Context.</strong> Empty and thin category pages on a store were being treated by Google as Soft 404s (pages that return a 200 status but look like errors), so they dropped out of the index and wasted crawl time.</p>
+          <p style="margin-bottom:1rem"><strong>What I did.</strong> Audited the affected templates, added proper handling for truly empty categories, removed accidental <code>noindex</code> directives on pages that should rank, and corrected <a href="/blog/technical-seo-audit-checklist/">canonicals</a> so Google stopped seeing duplicates.</p>
           <p><strong>Outcome.</strong> The affected category URLs returned to a clean indexable state and re-entered the index after recrawl.</p>
           <div class="tags"><span class="tag">e-commerce</span><span class="tag">Soft 404</span><span class="tag">noindex</span><span class="tag">canonical</span></div>
         </article>
@@ -203,8 +203,8 @@
         <article class="card reveal" id="redirect-chain">
           <span class="num" data-status="301">case 02 · 301</span>
           <h3>Untangling a <a href="/services/#redirects">redirect chain</a> after a migration</h3>
-          <p style="margin-bottom:1rem"><strong>Context.</strong> A site migration had left behind multi-hop redirect chains (old URL → interim URL → final URL), wasting crawl budget and diluting link signals.</p>
-          <p style="margin-bottom:1rem"><strong>What I did.</strong> Mapped every legacy URL to its correct destination, collapsed the chains into <a href="/blog/technical-seo-audit-checklist/">clean single-hop 301s</a>, fixed the resulting 4xx stragglers, and updated internal links to point at final URLs directly.</p>
+          <p style="margin-bottom:1rem"><strong>Context.</strong> A site migration had left behind redirect chains with several hops (old URL → middle URL → final URL), wasting crawl time and weakening link signals.</p>
+          <p style="margin-bottom:1rem"><strong>What I did.</strong> Mapped every old URL to its correct destination, collapsed the chains into <a href="/blog/technical-seo-audit-checklist/">clean single-hop 301s</a>, fixed the resulting 4xx stragglers, and updated internal links to point at final URLs directly.</p>
           <p><strong>Outcome.</strong> Redirects resolved in a single hop and the broken-link count in Search Console fell back toward zero.</p>
           <div class="tags"><span class="tag">migration</span><span class="tag">301 mapping</span><span class="tag">redirect chains</span><span class="tag">internal links</span></div>
         </article>
@@ -213,7 +213,7 @@
           <span class="num">case 03 · XML</span>
           <h3><a href="/services/#sitemaps">Sitemap architecture</a> for a large catalog</h3>
           <p style="margin-bottom:1rem"><strong>Context.</strong> A large store relied on a single oversized sitemap that crawlers struggled to process, leaving newer products and posts undiscovered.</p>
-          <p style="margin-bottom:1rem"><strong>What I did.</strong> Split the monolith into a sitemap index with separate child maps for products, blog posts, and static pages, then submitted and monitored coverage in <a href="/services/#search-console">Search Console</a>.</p>
+          <p style="margin-bottom:1rem"><strong>What I did.</strong> Split the big file into a sitemap index with separate child maps for products, blog posts, and static pages, then submitted and monitored coverage in <a href="/services/#search-console">Search Console</a>.</p>
           <p><strong>Outcome.</strong> Crawlers could read and track each section independently, improving discovery of new URLs.</p>
           <div class="tags"><span class="tag">sitemaps</span><span class="tag">sitemap index</span><span class="tag">crawl coverage</span></div>
         </article>
@@ -223,14 +223,14 @@
           <h3>Clean <a href="/services/#search-console">Search Console</a> foundation for a launch</h3>
           <p style="margin-bottom:1rem"><strong>Context.</strong> A newly launched site had no verified search presence and no way to measure organic performance.</p>
           <p style="margin-bottom:1rem"><strong>What I did.</strong> Verified the property via DNS/TXT records, submitted the sitemap so crawling began immediately, set up Bing Webmaster Tools in parallel, and connected Google Analytics for end-to-end tracking.</p>
-          <p><strong>Outcome.</strong> The site was measurable and crawlable from day one, with a verified property and a registered, error-free sitemap.</p>
+          <p><strong>Outcome.</strong> The site could be tracked and crawled from launch day, with a verified property and a registered, error-free sitemap.</p>
           <div class="tags"><span class="tag">GSC verification</span><span class="tag">DNS / TXT</span><span class="tag">Bing</span><span class="tag">Analytics</span></div>
         </article>
 
         <article class="card reveal" id="ga4-lead-tracking">
           <span class="num">case 05 · GTM</span>
           <h3><a href="/services/#analytics">Lead tracking setup with GA4 and Tag Manager</a></h3>
-          <p style="margin-bottom:1rem"><strong>Context.</strong> A business site had Google Analytics installed but no visibility into which actions actually turned into leads - phone clicks and form fills were invisible in the reports.</p>
+          <p style="margin-bottom:1rem"><strong>Context.</strong> A business site had Google Analytics installed but no visibility into which actions turned into leads. Phone clicks and form fills were missing from the reports.</p>
           <p style="margin-bottom:1rem"><strong>What I did.</strong> Set up GA4 and Google Tag Manager, built triggers and tags for click-to-call and form-submission events (Gravity Forms and Contact Form 7), and validated every event firing correctly in GA4's real-time view.</p>
           <p><strong>Outcome.</strong> Phone-call clicks and form submissions now show up as trackable events in GA4, giving a real read on which pages generate leads.</p>
           <div class="tags"><span class="tag">GA4</span><span class="tag">Google Tag Manager</span><span class="tag">lead tracking</span><span class="tag">form tracking</span></div>
@@ -240,7 +240,7 @@
           <span class="num">case 06 · cleanup</span>
           <h3><a href="/services/#migrations">Malware cleanup and migration</a> on an outdated WordPress site</h3>
           <p style="margin-bottom:1rem"><strong>Context.</strong> A WordPress site running long-outdated plugins had been compromised with injected malware, and needed to move hosts without carrying the infection over.</p>
-          <p style="margin-bottom:1rem"><strong>What I did.</strong> Identified and removed the malicious code, updated WordPress core and every outdated plugin, hardened the install, then migrated the cleaned site to its new host.</p>
+          <p style="margin-bottom:1rem"><strong>What I did.</strong> Identified and removed the malicious code, updated WordPress core and every outdated plugin, locked down the install, then migrated the cleaned site to its new host.</p>
           <p><strong>Outcome.</strong> The site came back clean on the new host with no reinfection, running on a fully updated plugin stack.</p>
           <div class="tags"><span class="tag">WordPress</span><span class="tag">malware cleanup</span><span class="tag">site migration</span><span class="tag">plugin updates</span></div>
         </article>
@@ -254,7 +254,7 @@
       <div class="band reveal">
         <div>
           <h2>Your site could be the next case study.</h2>
-          <p>If something technical is holding your rankings back, send it over - I'll tell you what I'd do first.</p>
+          <p>If something technical is holding your rankings back, send it over and I'll tell you what I'd do first.</p>
         </div>
         <a class="btn btn-primary" href="mailto:karkitrinabh30@gmail.com?subject=Technical%20SEO%20Case%20Study%20Request">Request a similar fix <span class="arrow">↗</span></a>
       </div>
@@ -265,7 +265,7 @@
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-grid">
-      <div><p class="foot-lead">Technical SEO that practices what it preaches - clean metadata, valid sitemaps, indexable pages.</p></div>
+      <div><p class="foot-lead">This site follows the same rules I use on client sites: clean metadata, a valid sitemap, and pages Google can index.</p></div>
       <div><h3>Pages</h3><a href="/about/">About</a><a href="/services/">Services</a><a href="/projects/">Work</a><a href="/blog/">Writing</a><a href="/technical-seo-nepal/">Technical SEO Nepal</a><a href="/seo-audit-nepal/">SEO Audit Nepal</a></div>
       <div><h3>Contact</h3><a href="mailto:karkitrinabh30@gmail.com">karkitrinabh30@gmail.com</a><a class="social-link" href="https://www.linkedin.com/in/trinabhkarki/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg viewBox="-1.5 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.35 8.1h4.3V23H.35V8.1Zm7.15 0h4.12v2.03h.06c.57-1.08 1.98-2.22 4.07-2.22C20.1 7.91 21 10.77 21 14.49V23h-4.3v-7.54c0-1.8-.03-4.12-2.51-4.12-2.51 0-2.9 1.96-2.9 3.99V23H7.5V8.1Z"/></svg><span>LinkedIn</span></a><a class="social-link" href="https://github.com/trinabhk" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55 0-.27-.01-1.13-.02-2.05-3.2.7-3.88-1.35-3.88-1.35-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.73-1.56-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18.91-.25 1.89-.38 2.86-.38.97 0 1.95.13 2.86.38 2.18-1.49 3.14-1.18 3.14-1.18.63 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.21.66.79.55C20.71 21.39 24 17.09 24 12c0-6.27-5.23-11.5-12-11.5Z"/></svg><span>GitHub</span></a><a class="social-link" href="https://www.instagram.com/trinabhkarki_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9A5.5 5.5 0 0 1 16.5 22h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9Zm4.5 3.3A4.7 4.7 0 1 1 12 16.7a4.7 4.7 0 0 1 0-9.4Zm0 2A2.7 2.7 0 1 0 12 14.7a2.7 2.7 0 0 0 0-5.4Zm5.1-2.65a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1Z"/></svg><span>Instagram</span></a><a href="/sitemap.xml">Sitemap</a></div>
     </div>

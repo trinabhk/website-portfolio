@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#F3F4F0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0C0E12" media="(prefers-color-scheme: dark)">
 <title>Technical SEO Audit Checklist I Actually Use | Trinabh Karki</title>
-<meta name="description" content="The exact order I work through a technical SEO audit - crawlability, indexing, canonicals, redirects, and sitemaps - and why sequence matters.">
+<meta name="description" content="The exact order I work through a technical SEO audit: crawling, indexing, canonicals, redirects, and sitemaps, and why the order matters.">
 <link rel="canonical" href="https://trinabh.com.np/blog/technical-seo-audit-checklist/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="article">
@@ -18,13 +18,13 @@
 <meta property="og:image" content="https://trinabh.com.np/images/og-banner.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Trinabh Karki - Technical SEO Analyst">
+<meta property="og:image:alt" content="Trinabh Karki, Technical SEO Analyst">
 <meta property="og:locale" content="en_NP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="A technical SEO audit checklist I actually use">
 <meta name="twitter:description" content="The exact order I work through a site when something isn't ranking.">
 <meta name="twitter:image" content="https://trinabh.com.np/images/og-banner.png">
-<meta name="twitter:image:alt" content="Trinabh Karki - Technical SEO Analyst">
+<meta name="twitter:image:alt" content="Trinabh Karki, Technical SEO Analyst">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -32,7 +32,7 @@
   "@id": "https://trinabh.com.np/blog/technical-seo-audit-checklist/#article",
   "mainEntityOfPage": "https://trinabh.com.np/blog/technical-seo-audit-checklist/",
   "headline": "A technical SEO audit checklist I actually use",
-  "description": "The exact order I work through a technical SEO audit - crawlability, indexing, canonicals, redirects, sitemaps, and status codes - and why doing it in sequence matters.",
+  "description": "The exact order I work through a technical SEO audit: crawling, indexing, canonicals, redirects, sitemaps, and status codes, and why the order matters.",
   "image": "https://trinabh.com.np/images/og-banner.png",
   "datePublished": "2026-06-16",
   "dateModified": "2026-06-16",
@@ -55,7 +55,7 @@
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/ibm-plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/main.css">
-<link rel="alternate" type="application/rss+xml" title="Trinabh Karki - Writing" href="/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Writing by Trinabh Karki" href="/feed.xml">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -95,37 +95,37 @@
       <h1 style="font-family:var(--display); font-weight:700; font-size:clamp(2rem,5vw,3rem); letter-spacing:-.025em; line-height:1.06; margin:0 0 1.4rem">A technical SEO audit checklist I actually use</h1>
 
       <div class="prose">
-        <p>When a page won't rank, the instinct is to reach for content and keywords. But more often than not the real problem is further down - Google either <a href="/blog/what-is-seo/">can't crawl the page, can't index it</a>, or is being told not to. So I work an audit in a fixed order, from the most fundamental signal up. If a step fails, the steps above it don't matter yet.</p>
+        <p>When a page won't rank, the instinct is to reach for content and keywords. But most of the time the real problem is deeper. Google either <a href="/blog/what-is-seo/">can't crawl the page, can't index it</a>, or is being told not to. So I work through an audit in a fixed order, starting with the most basic check. If a step fails, the steps above it don't matter yet.</p>
 
         <h2>1. Can Google reach it at all?</h2>
-        <p>Start with crawlability, because nothing downstream works if the crawler never arrives. I check <code>robots.txt</code> for accidental <code>Disallow</code> rules, confirm the page returns a <code>200</code> and not a redirect or error, and make sure it isn't orphaned - a page with no internal links pointing to it is a page Google may never find.</p>
+        <p>Start with crawlability, because nothing else works if the crawler never gets there. I check <code>robots.txt</code> for accidental <code>Disallow</code> rules, confirm the page returns a <code>200</code> and not a redirect or error, and make sure it isn't orphaned. A page with no internal links pointing to it is a page Google may never find.</p>
 
         <div class="callout">
           <span class="token"><span class="slash">//</span> quick check</span>
-          Fetch the URL and read the response header first. A page that silently 302s, or returns a 200 while showing an error, will waste your whole audit before you notice.
+          Fetch the URL and read the response header first. A page that quietly 302s, or returns a 200 while showing an error, will waste your whole audit before you notice.
         </div>
 
         <h2>2. Is it allowed to be indexed?</h2>
-        <p>Crawlable isn't the same as indexable. The two signals I check here are the <code>meta robots</code> tag and the <code>X-Robots-Tag</code> header - a stray <code>noindex</code> left over from a staging environment is one of the most common reasons a healthy page never appears in search. Then I check the canonical tag: it should point to the page's own preferred URL, not accidentally to a different page that swallows its ranking signals.</p>
+        <p>Crawlable isn't the same as indexable. The two signals I check here are the <code>meta robots</code> tag and the <code>X-Robots-Tag</code> header. A stray <code>noindex</code> left over from a staging environment is one of the most common reasons a healthy page never appears in search. Then I check the canonical tag: it should point to the page's own preferred URL, not accidentally to a different page that swallows its ranking signals.</p>
 
         <h2>3. Are duplicates splitting the signals?</h2>
-        <p>One piece of content reachable at several URLs (with and without a trailing slash, http and https, with tracking parameters) divides link equity and confuses Google about which version to rank. Canonicals and consistent internal linking fix this. The goal is one canonical URL per piece of content, declared the same way everywhere.</p>
+        <p>One piece of content reachable at several URLs (with and without a trailing slash, http and https, with tracking parameters) splits link value and confuses Google about which version to rank. Canonicals and consistent internal linking fix this. The goal is one canonical URL per piece of content, declared the same way everywhere.</p>
 
         <h2>4. Do the status codes tell the truth?</h2>
         <p>Status codes are the crawler's primary language, so they have to be honest:</p>
         <ul>
-          <li><strong>200</strong> - a real, live page. Make sure thin or empty pages aren't returning 200 while looking like errors; that's a <a href="/projects/#soft-404"><strong>Soft 404</strong></a>, and Google will treat it as low quality.</li>
-          <li><strong>301</strong> - a permanent move. Redirects should <a href="/projects/#redirect-chain">resolve in a single hop, never a chain</a>.</li>
-          <li><strong>404</strong> - genuinely gone. Fine in moderation, but broken internal links pointing at 404s leak crawl budget.</li>
+          <li><strong>200</strong>: a real, live page. Make sure thin or empty pages aren't returning 200 while looking like errors; that's a <a href="/projects/#soft-404"><strong>Soft 404</strong></a>, and Google will treat it as low quality.</li>
+          <li><strong>301</strong>: a permanent move. Redirects should <a href="/projects/#redirect-chain">resolve in a single hop, never a chain</a>.</li>
+          <li><strong>404</strong>: really gone. A few are fine, but broken internal links pointing at 404s leak crawl budget.</li>
         </ul>
 
         <h2>5. Can crawlers find everything efficiently?</h2>
-        <p>This is where the XML sitemap earns its place. It should list only canonical, indexable <code>200</code> URLs - no redirects, no <code>noindex</code> pages, no 404s. For a large site, one giant sitemap is hard to process; <a href="/projects/#sitemap-architecture">splitting it into a sitemap index with separate child maps</a> for products, posts, and pages makes coverage far easier for both Google and you to track.</p>
+        <p>This is where the XML sitemap helps. It should list only canonical, indexable <code>200</code> URLs: no redirects, no <code>noindex</code> pages, no 404s. For a large site, one giant sitemap is hard to process; <a href="/projects/#sitemap-architecture">splitting it into a sitemap index with separate child maps</a> for products, posts, and pages makes coverage far easier for both Google and you to track.</p>
 
         <blockquote>A sitemap is a set of recommendations, not commands. It helps discovery; it doesn't override the indexing signals above it. Get steps 1-4 right first, or you're just submitting a tidy list of pages Google has already decided to ignore.</blockquote>
 
         <h2>6. Confirm it in Search Console</h2>
-        <p>Finally, verify the fix held. The <a href="/services/#search-console">URL Inspection tool</a> tells you exactly how Google sees a page - its indexing status, the canonical Google chose (which may differ from yours), and whether the live page passes. When a URL moves from <code>Discovered</code> or <code>Crawled - currently not indexed</code> to <code>Indexed</code>, you know the work landed.</p>
+        <p>Finally, verify the fix held. The <a href="/services/#search-console">URL Inspection tool</a> tells you exactly how Google sees a page: its indexing status, the canonical Google chose (which may differ from yours), and whether the live page passes. When a URL moves from <code>Discovered</code> or <code>Crawled - currently not indexed</code> to <code>Indexed</code>, you know the work landed.</p>
 
         <h2>The short version</h2>
         <p>Reachable → indexable → de-duplicated → honest status codes → discoverable → verified. Always in that order. Most "mystery" ranking problems are just one broken link in that chain, and fixing it is far less mysterious than it looks.</p>
@@ -134,7 +134,7 @@
       <div class="band reveal" style="margin-top:3rem">
         <div>
           <h2 style="font-size:1.5rem">Want me to run this on your site?</h2>
-          <p>I do exactly <a href="/services/#technical-audits">this audit</a> for clients - and fix what it turns up.</p>
+          <p>I do exactly <a href="/services/#technical-audits">this audit</a> for clients, and I fix what it turns up.</p>
         </div>
         <a class="btn btn-primary" href="mailto:karkitrinabh30@gmail.com?subject=Technical%20SEO%20Help">Email me <span class="arrow">↗</span></a>
       </div>
@@ -145,7 +145,7 @@
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-grid">
-      <div><p class="foot-lead">Technical SEO that practices what it preaches - clean metadata, valid sitemaps, indexable pages.</p></div>
+      <div><p class="foot-lead">This site follows the same rules I use on client sites: clean metadata, a valid sitemap, and pages Google can index.</p></div>
       <div><h3>Pages</h3><a href="/about/">About</a><a href="/services/">Services</a><a href="/projects/">Work</a><a href="/blog/">Writing</a><a href="/technical-seo-nepal/">Technical SEO Nepal</a><a href="/seo-audit-nepal/">SEO Audit Nepal</a></div>
       <div><h3>Contact</h3><a href="mailto:karkitrinabh30@gmail.com">karkitrinabh30@gmail.com</a><a class="social-link" href="https://www.linkedin.com/in/trinabhkarki/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg viewBox="-1.5 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.35 8.1h4.3V23H.35V8.1Zm7.15 0h4.12v2.03h.06c.57-1.08 1.98-2.22 4.07-2.22C20.1 7.91 21 10.77 21 14.49V23h-4.3v-7.54c0-1.8-.03-4.12-2.51-4.12-2.51 0-2.9 1.96-2.9 3.99V23H7.5V8.1Z"/></svg><span>LinkedIn</span></a><a class="social-link" href="https://github.com/trinabhk" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55 0-.27-.01-1.13-.02-2.05-3.2.7-3.88-1.35-3.88-1.35-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.75.4-1.27.73-1.56-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18.91-.25 1.89-.38 2.86-.38.97 0 1.95.13 2.86.38 2.18-1.49 3.14-1.18 3.14-1.18.63 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.21.66.79.55C20.71 21.39 24 17.09 24 12c0-6.27-5.23-11.5-12-11.5Z"/></svg><span>GitHub</span></a><a class="social-link" href="https://www.instagram.com/trinabhkarki_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9A5.5 5.5 0 0 1 16.5 22h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9Zm4.5 3.3A4.7 4.7 0 1 1 12 16.7a4.7 4.7 0 0 1 0-9.4Zm0 2A2.7 2.7 0 1 0 12 14.7a2.7 2.7 0 0 0 0-5.4Zm5.1-2.65a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1Z"/></svg><span>Instagram</span></a><a href="/sitemap.xml">Sitemap</a></div>
     </div>

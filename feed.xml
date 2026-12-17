@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Trinabh Karki - Writing</title>
+    <title>Writing by Trinabh Karki</title>
     <link>https://trinabh.com.np/blog/</link>
-    <description>Practical technical SEO notes - indexing, crawlability, sitemaps, and SEO for businesses in Nepal.</description>
+    <description>Practical technical SEO notes on indexing, crawling, sitemaps, and SEO for businesses in Nepal.</description>
     <language>en</language>
     <copyright>Trinabh Karki</copyright>
     <managingEditor>karkitrinabh30@gmail.com (Trinabh Karki)</managingEditor>
@@ -15,7 +15,7 @@
       <link>https://trinabh.com.np/blog/what-is-seo/</link>
       <guid isPermaLink="true">https://trinabh.com.np/blog/what-is-seo/</guid>
       <pubDate>Sat, 01 Aug 2026 09:00:00 +0545</pubDate>
-      <description>A practical, jargon-free explanation of search engine optimization - how it works, its three layers, and why it matters.</description>
+      <description>A plain explanation of search engine optimization: how it works, its three layers, and why it matters.</description>
       <atom:updated>2026-12-17T09:00:00+05:45</atom:updated>
     </item>
     <item>
@@ -31,7 +31,7 @@
       <link>https://trinabh.com.np/blog/technical-seo-audit-checklist/</link>
       <guid isPermaLink="true">https://trinabh.com.np/blog/technical-seo-audit-checklist/</guid>
       <pubDate>Tue, 16 Jun 2026 09:00:00 +0545</pubDate>
-      <description>The exact order I work through a site when something isn&apos;t ranking - from crawlability and indexing down to sitemaps and status codes - and why sequence matters.</description>
+      <description>The exact order I check a site in when something isn&apos;t ranking, from crawling and indexing down to sitemaps and status codes, and why the order matters.</description>
       <atom:updated>2026-12-17T09:00:00+05:45</atom:updated>
     </item>
   </channel>

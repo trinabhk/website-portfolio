@@ -37,7 +37,7 @@ const POSTS = [
     file: 'blog/what-is-seo/index.html',
     url: '/blog/what-is-seo/',
     title: 'What Is SEO? A Straight Answer From an SEO Analyst',
-    description: 'A practical, jargon-free explanation of search engine optimization - how it works, its three layers, and why it matters.',
+    description: 'A plain explanation of search engine optimization: how it works, its three layers, and why it matters.',
     published: '2026-08-01',
     priority: '0.7',
   },
@@ -53,7 +53,7 @@ const POSTS = [
     file: 'blog/technical-seo-audit-checklist/index.html',
     url: '/blog/technical-seo-audit-checklist/',
     title: 'A technical SEO audit checklist I actually use',
-    description: "The exact order I work through a site when something isn't ranking - from crawlability and indexing down to sitemaps and status codes - and why sequence matters.",
+    description: "The exact order I check a site in when something isn't ranking, from crawling and indexing down to sitemaps and status codes, and why the order matters.",
     published: '2026-06-16',
     priority: '0.6',
   },
@@ -140,9 +140,9 @@ const newest = POSTS.map((p) => modDate(p.file, p.published)).sort().reverse()[0
 const feed = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Trinabh Karki - Writing</title>
+    <title>Writing by Trinabh Karki</title>
     <link>${ORIGIN}/blog/</link>
-    <description>Practical technical SEO notes - indexing, crawlability, sitemaps, and SEO for businesses in Nepal.</description>
+    <description>Practical technical SEO notes on indexing, crawling, sitemaps, and SEO for businesses in Nepal.</description>
     <language>en</language>
     <copyright>Trinabh Karki</copyright>
     <managingEditor>karkitrinabh30@gmail.com (Trinabh Karki)</managingEditor>
