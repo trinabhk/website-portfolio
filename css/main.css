@@ -514,6 +514,9 @@ code {
 .stamp:nth-child(n+2) ul { columns: 1; }
 .stamp li { padding: .2rem 0; color: var(--ink); font-size: .98rem; break-inside: avoid; }
 .photo-grid.two { grid-template-columns: repeat(2, 1fr); }
+.photo-grid.one { grid-template-columns: minmax(0, 420px); justify-content: center; }
+.photo-grid.one .photo { margin-top: 0; }
+.photo-grid.one.wide { grid-template-columns: minmax(0, 620px); }
 .photo-grid.two .photo:nth-child(2) { margin-top: 1.6rem; }
 .photo-grid a { display: block; }
 .photo-grid a .photo { transition: transform .3s var(--ease); }
