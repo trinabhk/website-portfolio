@@ -28,6 +28,8 @@ const PAGES = [
   { file: 'seo-audit-nepal/index.html', url: '/seo-audit-nepal/', changefreq: 'monthly', priority: '0.9' },
   { file: 'projects/index.html', url: '/projects/', changefreq: 'monthly', priority: '0.8' },
   { file: 'blog/index.html', url: '/blog/', changefreq: 'weekly', priority: '0.7' },
+  { file: 'treks/index.html', url: '/treks/', changefreq: 'monthly', priority: '0.7' },
+  { file: 'treks/panch-pokhari/index.html', url: '/treks/panch-pokhari/', changefreq: 'monthly', priority: '0.6' },
 ];
 
 // Blog posts, newest first. `published` is the authored date shown on the page;
