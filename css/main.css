@@ -522,3 +522,10 @@ code {
 .photo-grid a .photo { transition: transform .3s var(--ease); }
 .photo-grid a:hover .photo { transform: rotate(0deg) translateY(-3px); }
 @media (max-width: 480px) { .photo-grid, .photo-grid.two { grid-template-columns: 1fr; } .photo-grid .photo { margin-top: 0 !important; } }
+
+/* ---------- trekking tips ---------- */
+.prose .learned { font-family: var(--mono); font-size: .78rem; letter-spacing: .02em; margin-top: -.4rem; padding-left: .8rem; border-left: 2px solid var(--taupe); }
+.table-wrap { overflow-x: auto; margin: 1.2rem 0 2rem; }
+.trek-table { width: 100%; border-collapse: collapse; font-size: .92rem; min-width: 520px; }
+.trek-table th { font-family: var(--mono); font-size: .74rem; font-weight: 400; letter-spacing: .04em; text-transform: uppercase; text-align: left; padding: .5rem .7rem; border-bottom: 1.5px solid var(--taupe); }
+.trek-table td { padding: .7rem; border-bottom: 1px solid var(--line); vertical-align: top; }

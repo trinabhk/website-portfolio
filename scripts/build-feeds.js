@@ -29,6 +29,7 @@ const PAGES = [
   { file: 'projects/index.html', url: '/projects/', changefreq: 'monthly', priority: '0.8' },
   { file: 'blog/index.html', url: '/blog/', changefreq: 'weekly', priority: '0.7' },
   { file: 'treks/index.html', url: '/treks/', changefreq: 'monthly', priority: '0.7' },
+  { file: 'treks/trekking-tips/index.html', url: '/treks/trekking-tips/', changefreq: 'monthly', priority: '0.7' },
   { file: 'treks/panch-pokhari/index.html', url: '/treks/panch-pokhari/', changefreq: 'monthly', priority: '0.6' },
   { file: 'treks/north-annapurna-base-camp/index.html', url: '/treks/north-annapurna-base-camp/', changefreq: 'monthly', priority: '0.6' },
   { file: 'treks/mardi-himal/index.html', url: '/treks/mardi-himal/', changefreq: 'monthly', priority: '0.6' },
